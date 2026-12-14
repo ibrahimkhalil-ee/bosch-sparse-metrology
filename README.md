@@ -1,7 +1,7 @@
 [README.md](https://github.com/user-attachments/files/33981642/README.md)
 # Sparse Metrology for Bosch Silicon Etching with Learned Measurement Sites and Process Data
 
-Code and results for the paper *Sparse Metrology for Bosch Silicon Etching with Learned Measurement Sites and Process Data* (D. Sadekeen, submitted).
+Code and results for the paper *Sparse Metrology for Bosch Silicon Etching with Learned Measurement Sites and Process Data*  (submitted).
 
 Fabs measure etch depth at only a few sites per wafer. Using the public Bosch etch dataset of Sayyed et al., this project asks:
 
